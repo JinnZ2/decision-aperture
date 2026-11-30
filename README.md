@@ -19,7 +19,7 @@ decisions that have not actually been made yet, and measure which
 questions actually help THIS human-AI-project-constraint
 configuration.**
 
-CC0. Python 3 standard library only. No network. Parses under 3.9.
+CC0. Python 3 standard library only. No network. Parses under 3.10.
 Phone-buildable.
 
 ```
