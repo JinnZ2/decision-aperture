@@ -3,6 +3,8 @@
 
 > Before reading or editing anything here, read READ_ME_THIS_WAY.md.
 > Mismatches, dead ends and odd names in this repo are kept on purpose.
+> Looking for a tool by what's going wrong?
+> See TOOL_FINDER: https://github.com/JinnZ2/Simulators/blob/main/TOOL_FINDER/TOOL_FINDER.md
 
 # decision-aperture
 
@@ -20,7 +22,7 @@ decisions that have not actually been made yet, and measure which
 questions actually help THIS human-AI-project-constraint
 configuration.**
 
-CC0. Python 3 standard library only. No network. Parses under 3.9.
+CC0. Python 3 standard library only. No network. Parses under 3.10.
 Phone-buildable.
 
 ```
